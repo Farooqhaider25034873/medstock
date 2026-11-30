@@ -120,5 +120,4 @@ medstock/
 The sample data in `data/stock.json` is made up for testing. It contains no real customer
 or personal information.
 
-## Use of generative AI
 
