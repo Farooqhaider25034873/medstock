@@ -121,6 +121,6 @@ The sample data in `data/stock.json` is made up for testing. It contains no real
 or personal information.
 
 ## Use of generative AI
-Generative AI was used during this project to help
+Generative AI (claude) was used during this project to help
 choose the topic. While I was facing issues in files cli.py and gui.py and I took its help honestly. I reviewed, ran and tested the code myself, committed it to
 this repository, and recorded the demo.
